@@ -1,2 +1,0 @@
-# Dairymanagingsite
-Dairymanagingsite
